@@ -22,6 +22,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | Tập | Nội dung | Chạy thử |
 |---|---|---|
 | 9 | P9: AI chỉ có 2 con số mà đoán được tiền taxi. Nó học thế nào? Một phép nhân, một phép cộng, dạy bằng cách thử hết mười nghìn cặp số | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap09/tap09.ipynb) |
+| 10 | P10: AI tự sửa sai từng chút một. Nó biết sửa về phía nào? Nhích thử mỗi con số, đi về phía bớt lệch, chọn cỡ bước | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap10/tap10.ipynb) |
 
 ## Cách chạy
 
@@ -29,16 +30,16 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 2. Chọn Runtime > Run all, hoặc chạy từng ô bằng Shift + Enter.
 3. Thử đổi ảnh của bạn ở ô 3 và xem mô hình đoán ra gì.
 
-Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch torchvision pillow`, rồi mở file `.ipynb` bằng Jupyter hoặc VS Code. Tập 9 chỉ cần `numpy pandas matplotlib`.
+Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch torchvision pillow`, rồi mở file `.ipynb` bằng Jupyter hoặc VS Code. Tập 9 và 10 chỉ cần `numpy pandas matplotlib`.
 
 ## Nguồn
 
 - Mô hình ResNet-18 và trọng số IMAGENET1K_V1: thư viện torchvision (BSD-3-Clause).
 - Ảnh thử: xem `tap01/anh/NGUON.md`.
 - Bộ 112 ảnh tập 2: xem `tap02/DU-LIEU.md` (ảnh chụp từ Wikimedia Commons, CC0 / phạm vi công cộng / CC BY, có ghi tác giả). Dữ liệu tập 3: xem `tap03/DU-LIEU.md`. Ảnh giấy in chữ tập 6: xem `tap06/NGUON.md`. Ảnh hoá đơn, vé tập 8: xem `tap08/NGUON.md`.
-- Dữ liệu cuốc taxi tập 9: TLC Trip Record Data của Ủy ban Taxi và Limousine thành phố New York, đã lọc và rút mẫu; xem `tap09/NGUON.md`.
+- Dữ liệu cuốc taxi tập 9 và 10 (tập 10 tải lại tệp trong `tap09/`): TLC Trip Record Data của Ủy ban Taxi và Limousine thành phố New York, đã lọc và rút mẫu; xem `tap09/NGUON.md`.
 - Mô hình CLIP ViT-B-32 của OpenAI, tải qua thư viện open_clip (tập 8).
 
 ## Giấy phép
 
-Code và notebook trong repo này theo giấy phép MIT (file `LICENSE`). Ảnh theo giấy phép riêng ghi ở `tap01/anh/NGUON.md` và `tap02/DU-LIEU.md`; ảnh tập 8 ghi từng tấm ở `tap08/NGUON.md`. Dữ liệu taxi tập 9 không thuộc giấy phép MIT, điều kiện dùng lại ghi ở `tap09/NGUON.md`.
+Code và notebook trong repo này theo giấy phép MIT (file `LICENSE`). Ảnh theo giấy phép riêng ghi ở `tap01/anh/NGUON.md` và `tap02/DU-LIEU.md`; ảnh tập 8 ghi từng tấm ở `tap08/NGUON.md`. Dữ liệu taxi tập 9 và 10 không thuộc giấy phép MIT, điều kiện dùng lại ghi ở `tap09/NGUON.md`.
