@@ -1,0 +1,52 @@
+# Nguồn ảnh của gói tap16/mat-ban-va-the.zip
+
+- **`the/`: 56 tấm thẻ MẪU tự vẽ** (28 mặt trước, 28 mặt sau), 132 × 84 điểm ảnh, nền trong suốt. Tên, số, mặt người đều bịa, có chữ MẪU, không phải giấy tờ thật. Theo giấy phép MIT của kho mã.
+- **`nen/`: 134 tấm ảnh nền** (phần lớn là mặt bàn với đồ đạc) lấy từ 42 ảnh chụp trên Wikimedia Commons, 192 × 144 điểm ảnh. Giấy phép: 28 ảnh CC0, 6 ảnh Public domain, 8 ảnh CC BY. Ảnh giữ giấy phép gốc, KHÔNG thuộc giấy phép MIT của phần code.
+- **Đã sửa so với ảnh gốc:** cắt về khung 4:3 và thu nhỏ. Ảnh `lan-...` có 5 tấm từ cùng một ảnh gốc, mỗi tấm cắt lệch đi một chút, đổi sáng tối một chút. Khi chạy, Colab lật ngang ngẫu nhiên và dán thẻ mẫu lên.
+- Dùng lại ảnh CC BY thì phải ghi tên tác giả, giấy phép và nói là đã sửa, theo bảng dưới.
+- Đã xem từng ảnh ngày 25/12/2026: không có người, không có ảnh chân dung, không có tên người hay biển số. Vài máy tính có logo nhỏ của hãng, ở cỡ này gần như không thấy.
+
+| Ảnh | Số tấm | Tên gốc trên Commons | Tác giả | Giấy phép | Trang gốc |
+|---|---|---|---|---|---|
+| khac-03 | 1 | Xe đạp ơi - 271220092455.jpg | Newone | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | <https://commons.wikimedia.org/wiki/File:Xe_%C4%91%E1%BA%A1p_%C6%A1i_-_271220092455.jpg> |
+| khac-04 | 1 | Aaron Burden 2016-12-28 (Unsplash).jpg | Aaron Burden aaronburden | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Aaron_Burden_2016-12-28_(Unsplash).jpg> |
+| khac-05 | 1 | Antique-books-woodward.jpg | Liam Quin | Public domain | <https://commons.wikimedia.org/wiki/File:Antique-books-woodward.jpg> |
+| khac-06 | 1 | 19th century tea- and coffee-cups anaglyph.jpg | Koperczak | Public domain | <https://commons.wikimedia.org/wiki/File:19th_century_tea-_and_coffee-cups_anaglyph.jpg> |
+| khac-07 | 1 | 9494Coffee cups of the Philippines.jpg | Judgefloro | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:9494Coffee_cups_of_the_Philippines.jpg> |
+| khac-08 | 1 | Afternoon Coffee.jpg | tritra tralala | Public domain | <https://commons.wikimedia.org/wiki/File:Afternoon_Coffee.jpg> |
+| khac-09 | 1 | Albert computer keyboard front.JPG | Snuci | Public domain | <https://commons.wikimedia.org/wiki/File:Albert_computer_keyboard_front.JPG> |
+| khac-11 | 1 | DG 東莞 DongGuan 南城區 Nancheng 鴻福路 HongFu Road 東莞京東商場 JD Shopping Mall Electronics Showroom December 2024 R12S 22 Keyboards.jpg | NAS 238 WMMNO | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:DG_%E6%9D%B1%E8%8E%9E_DongGuan_%E5%8D%97%E5%9F%8E%E5%8D%80_Nancheng_%E9%B4%BB%E7%A6%8F%E8%B7%AF_HongFu_Road_%E6%9D%B1%E8%8E%9E%E4%BA%AC%E6%9D%B1%E5%95%86%E5%A0%B4_JD_Shopping_Mall_Electronics_Showroom_December_2024_R12S_22_Keyboards.jpg> |
+| khac-14 | 1 | A fresh, ripe Pineapple.jpg | VickyOmondi | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:A_fresh,_ripe_Pineapple.jpg> |
+| khac-15 | 1 | Andrew Branch 2017-05-25 (Unsplash 8F73TXwfttU).jpg | Andrew Branch denae_andrew | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Andrew_Branch_2017-05-25_(Unsplash_8F73TXwfttU).jpg> |
+| khac-16 | 1 | 20250710 Fruits at the market in Khimki (28842).jpg | SergeyA-Russia (người tải lên, ghi "Own work") | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | <https://commons.wikimedia.org/wiki/File:20250710_Fruits_at_the_market_in_Khimki_(28842).jpg> |
+| khac-17 | 1 | Achimenes cettoana in cultivation.jpg | SiGarb | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Achimenes_cettoana_in_cultivation.jpg> |
+| khac-18 | 1 | Achimenes pedunculata in cultivation.jpg | SiGarb | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Achimenes_pedunculata_in_cultivation.jpg> |
+| khac-20 | 1 | Dell Latitude 7400 Keyboard.jpg | Jackedak | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Dell_Latitude_7400_Keyboard.jpg> |
+| khac-21 | 1 | 2015-365-19 It is Time to Write (16323898735).jpg | cogdogblog | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:2015-365-19_It_is_Time_to_Write_(16323898735).jpg> |
+| khac-22 | 1 | A pen writing "Example".jpg | Jiafei Slay Queen | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:A_pen_writing_%22Example%22.jpg> |
+| khac-24 | 1 | Ambérieu-en-Bugey en janvier 2018 - 4.JPG | Benoît Prieur | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Amb%C3%A9rieu-en-Bugey_en_janvier_2018_-_4.JPG> |
+| khac-29 | 1 | 21 MDS offers virtual appointments (3713414).jpeg | U.S. Space Force image by 2nd Lt. Scarlett Trujillo | Public domain | <https://commons.wikimedia.org/wiki/File:21_MDS_offers_virtual_appointments_(3713414).jpeg> |
+| khac-32 | 1 | Banhcanhcua.jpg | bánh canh cu | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | <https://commons.wikimedia.org/wiki/File:Banhcanhcua.jpg> |
+| lan-03 | 5 | Coffee on a concrete surface (Unsplash).jpg | Ali Inay inayali | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Coffee_on_a_concrete_surface_(Unsplash).jpg> |
+| lan-06 | 5 | NeXTstation SGI O2 Desk.jpeg | Blake Patterson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | <https://commons.wikimedia.org/wiki/File:NeXTstation_SGI_O2_Desk.jpeg> |
+| lan-09 | 5 | Minimal desk and painting (Unsplash).jpg | Breather breather | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Minimal_desk_and_painting_(Unsplash).jpg> |
+| lan-12 | 5 | Winter Workspace 2 (Unsplash).jpg | Norbert Levajsics levajsics | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Winter_Workspace_2_(Unsplash).jpg> |
+| lan-18 | 5 | Coffee table corner in a London apartment (Unsplash).jpg | Alexander Pemberton socios | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Coffee_table_corner_in_a_London_apartment_(Unsplash).jpg> |
+| lan-24 | 5 | Table in Kitchen, Ewelme Cottage.jpg | Bjankuloski06 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | <https://commons.wikimedia.org/wiki/File:Table_in_Kitchen,_Ewelme_Cottage.jpg> |
+| lan-27 | 5 | Tulips on a computer desk (Unsplash).jpg | Alexander Filonchik alexphilpro | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Tulips_on_a_computer_desk_(Unsplash).jpg> |
+| lan-30 | 5 | Japanese Desk (Unsplash).jpg | Luke Chesser lukechesser | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Japanese_Desk_(Unsplash).jpg> |
+| lan-33 | 5 | Kitchen-display-orcm-tn1.jpg | Brian Stansberry (photographer) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | <https://commons.wikimedia.org/wiki/File:Kitchen-display-orcm-tn1.jpg> |
+| lan-36 | 5 | Laptop on a neat desk (Unsplash).jpg | Norbert Levajsics levajsics | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg> |
+| lan-45 | 5 | Home-office-336377.jpg | By Free-Photos from Pixabay | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Home-office-336377.jpg> |
+| lan-48 | 5 | Apple iMac G5 with iSight.jpg | Fernando Carmona | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | <https://commons.wikimedia.org/wiki/File:Apple_iMac_G5_with_iSight.jpg> |
+| lan-51 | 5 | Ruler and laptop on a desk (Unsplash).jpg | Oli Dale olidale | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Ruler_and_laptop_on_a_desk_(Unsplash).jpg> |
+| lan-54 | 5 | Dual monitor setup in a gaming room with keyboard and mouse in focus.jpg | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | <https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg> |
+| lan-57 | 5 | Coffee and recipe on a table (Unsplash).jpg | Brigitte Tohm brigittetohm | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Coffee_and_recipe_on_a_table_(Unsplash).jpg> |
+| lan-60 | 5 | Apple mouse and keyboard (Unsplash).jpg | Grovemade grovemade | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Apple_mouse_and_keyboard_(Unsplash).jpg> |
+| lan-63 | 5 | Coffee tables in front of a comfy sofa (Unsplash).jpg | Sophia Baboolal sophiababoolal | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Coffee_tables_in_front_of_a_comfy_sofa_(Unsplash).jpg> |
+| lan-66 | 5 | Winter Workspace (Unsplash).jpg | Norbert Levajsics levajsics | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Winter_Workspace_(Unsplash).jpg> |
+| lan-69 | 5 | Kitchen table (Unsplash).jpg | Clem Onojeghuo clemono2 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Kitchen_table_(Unsplash).jpg> |
+| lan-72 | 5 | Futuro House no. 001, kitchen area, sink, kitchen table.jpg | Vikebe | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Futuro_House_no._001,_kitchen_area,_sink,_kitchen_table.jpg> |
+| lan-75 | 5 | Carlyle's Writing-desk and Chair.jpg | Unknown authorUnknown author | Public domain | <https://commons.wikimedia.org/wiki/File:Carlyle%27s_Writing-desk_and_Chair.jpg> |
+| lan-78 | 5 | Desk Setup (Unsplash).jpg | Luke Chesser lukechesser | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | <https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg> |
+| lan-84 | 5 | A white mug filled with warm coffee.jpg | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | <https://commons.wikimedia.org/wiki/File:A_white_mug_filled_with_warm_coffee.jpg> |
