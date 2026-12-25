@@ -23,6 +23,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 |---|---|---|
 | 9 | P9: AI chỉ có 2 con số mà đoán được tiền taxi. Nó học thế nào? Một phép nhân, một phép cộng, dạy bằng cách thử hết mười nghìn cặp số | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap09/tap09.ipynb) |
 | 10 | P10: AI tự sửa sai từng chút một. Nó biết sửa về phía nào? Nhích thử mỗi con số, đi về phía bớt lệch, chọn cỡ bước | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap10/tap10.ipynb) |
+| 11 | P11: AI chắc 99% mà vẫn sai. Con số đó ở đâu ra? Mở phần trả lời: ba điểm, chia một trăm phần trăm (softmax), mức chắc trước thứ chưa được học | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap11/tap11.ipynb) |
 
 ## Cách chạy
 
@@ -38,6 +39,7 @@ Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch tor
 - Ảnh thử: xem `tap01/anh/NGUON.md`.
 - Bộ 112 ảnh tập 2: xem `tap02/DU-LIEU.md` (ảnh chụp từ Wikimedia Commons, CC0 / phạm vi công cộng / CC BY, có ghi tác giả). Dữ liệu tập 3: xem `tap03/DU-LIEU.md`. Ảnh giấy in chữ tập 6: xem `tap06/NGUON.md`. Ảnh hoá đơn, vé tập 8: xem `tap08/NGUON.md`.
 - Dữ liệu cuốc taxi tập 9 và 10 (tập 10 tải lại tệp trong `tap09/`): TLC Trip Record Data của Ủy ban Taxi và Limousine thành phố New York, đã lọc và rút mẫu; xem `tap09/NGUON.md`.
+- Giá trị tính sẵn tập 11 (không kèm ảnh): xem `tap11/NGUON.md`.
 - Mô hình CLIP ViT-B-32 của OpenAI, tải qua thư viện open_clip (tập 8).
 
 ## Giấy phép
