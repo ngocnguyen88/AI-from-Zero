@@ -25,6 +25,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 10 | P10: AI tự sửa sai từng chút một. Nó biết sửa về phía nào? Nhích thử mỗi con số, đi về phía bớt lệch, chọn cỡ bước | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap10/tap10.ipynb) |
 | 11 | P11: AI chắc 99% mà vẫn sai. Con số đó ở đâu ra? Mở phần trả lời: ba điểm, chia một trăm phần trăm (softmax), mức chắc trước thứ chưa được học | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap11/tap11.ipynb) |
 | 12 | P12: Bỏ một dòng code, AI nhiều lớp chỉ còn là đường thẳng. Đoán tốc độ taxi theo giờ, xếp hai lớp, bật tắt ReLU | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap12/tap12.ipynb) |
+| 13 | P13: AI sửa 11 triệu con số một lượt bằng cách đi ngược. Tự viết lượt đi ngược cho hộp 25 con số, so với nhích thử và với PyTorch | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap13/tap13.ipynb) |
 
 ## Cách chạy
 
