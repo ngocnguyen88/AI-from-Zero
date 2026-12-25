@@ -27,6 +27,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 12 | P12: Bỏ một dòng code, AI nhiều lớp chỉ còn là đường thẳng. Đoán tốc độ taxi theo giờ, xếp hai lớp, bật tắt ReLU | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap12/tap12.ipynb) |
 | 13 | P13: AI sửa 11 triệu con số một lượt bằng cách đi ngược. Tự viết lượt đi ngược cho hộp 25 con số, so với nhích thử và với PyTorch | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap13/tap13.ipynb) |
 | 14 | P14: Chỉ đổi cây số ra mét, AI học mãi không xong. Trừ rồi chia từng cột, và đếm số lượt phải học của từng cách ghi | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap14/tap14.ipynb) |
+| 15 | P15: Hai mươi cuốc xe và cái hộp hơn bốn nghìn con số. Học lâu hơn mà đoán cuốc lạ tệ hơn, và ba cách bớt | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap15/tap15.ipynb) |
 
 ## Cách chạy
 
