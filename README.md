@@ -30,6 +30,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 15 | P15: Hai mươi cuốc xe và cái hộp hơn bốn nghìn con số. Học lâu hơn mà đoán cuốc lạ tệ hơn, và ba cách bớt | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap15/tap15.ipynb) |
 | 16 | P16: Dời tấm thẻ sang phải là AI không thấy nữa. Hộp nối hết và cái khung nhỏ đi khắp ảnh | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap16/tap16.ipynb) |
 | 17 | P17: Mình chưa dạy mà AI đã nhận ra ô chân dung trên thẻ. Mở mô hình đi mượn xem có sẵn gì, rồi thay từng phần bằng con số ngẫu nhiên | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap17/tap17.ipynb) |
+| 18 | P18: AI học mãi không lên mà máy không báo lỗi. Tìm từ đâu? Bắt nó học thuộc vài tấm, và kiểu viết sai mà cách thử này bỏ lọt | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap18/tap18.ipynb) |
 
 ## Cách chạy
 
@@ -51,4 +52,4 @@ Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch tor
 
 ## Giấy phép
 
-Code và notebook trong repo này theo giấy phép MIT (file `LICENSE`). Ảnh theo giấy phép riêng ghi ở `tap01/anh/NGUON.md` và `tap02/DU-LIEU.md`; ảnh tập 8 ghi từng tấm ở `tap08/NGUON.md`. Ảnh nền trong `tap16/mat-ban-va-the.zip` giữ giấy phép gốc, ghi từng ảnh ở `tap16/NGUON.md`. Ảnh nền trong `tap17/the-va-ban.zip` giữ giấy phép gốc, ghi từng ảnh ở `tap17/NGUON.md`. Dữ liệu taxi tập 9, 10 và 12 không thuộc giấy phép MIT, điều kiện dùng lại ghi ở `tap09/NGUON.md`.
+Code và notebook trong repo này theo giấy phép MIT (file `LICENSE`). Ảnh theo giấy phép riêng ghi ở `tap01/anh/NGUON.md` và `tap02/DU-LIEU.md`; ảnh tập 8 ghi từng tấm ở `tap08/NGUON.md`. Ảnh nền trong `tap16/mat-ban-va-the.zip` giữ giấy phép gốc, ghi từng ảnh ở `tap16/NGUON.md`. Ảnh nền trong `tap17/the-va-ban.zip` giữ giấy phép gốc, ghi từng ảnh ở `tap17/NGUON.md`. Ảnh nền trong `tap18/the-mau.zip` giữ giấy phép gốc, ghi từng ảnh ở `tap18/NGUON.md`. Dữ liệu taxi tập 9, 10 và 12 không thuộc giấy phép MIT, điều kiện dùng lại ghi ở `tap09/NGUON.md`.
