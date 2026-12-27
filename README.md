@@ -39,6 +39,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 19 | P19: AI chỉ biết tính số, vậy chữ bạn gõ thành số nào? Đưa nguyên mã chữ cái vào, rồi phát cho mỗi tiếng một hàng 32 con số bốc đại để máy tự sửa | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap19/tap19.ipynb) |
 | 20 | P20: Gõ chữ AI chưa gặp bao giờ, nó đọc kiểu gì? Dính dần từ chữ cái lên cho tới khi bảng đầy 2.000 mảnh, rồi gõ chữ của bạn vào coi nó cắt ra sao | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap20/tap20.ipynb) |
 | 21 | P21: Gõ không dấu, AI nhìn vào đâu mà đọc đúng? Dạy một cái hộp nhìn hàng xóm để thêm dấu, thay thử từng tiếng coi nó dùng chỗ nào, rồi gõ câu của bạn vào | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap21/tap21.ipynb) |
+| 22 | P22: AI viết cả đoạn văn mà chỉ đoán từng tiếng? Cho một cái hộp nhỏ tự viết tiếp truyện xưa, coi nó kẹt ở đâu, dò coi nó có chép không, rồi gõ câu mở của bạn vào | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap22/tap22.ipynb) |
 
 ## Cách chạy
 
