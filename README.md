@@ -45,6 +45,7 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 25 | P25: Thêm đúng một câu, AI thôi gọi tấm thẻ là phong bì. Đổi ảnh và câu ra cùng một kiểu hàng số rồi so, đếm coi danh sách thiếu tên thì nó gọi nhầm bao nhiêu tờ giấy, rồi thử ảnh và câu của bạn | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap25/tap25.ipynb) |
 | 26 | P26: Thẻ hơi mờ, AI đọc trật một chữ số mà không báo. Đưa thẻ mẫu do code tự vẽ cho một mô hình chữ đọc được ảnh, làm mờ dần coi chữ số nào trật, rồi tự viết câu dặn coi nó có nói là không đọc được không | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap26/tap26.ipynb) |
 | 27 | P27: Ảnh có hai tấm thẻ, AI khoanh vào chỗ trống ở giữa. Dán thẻ mẫu lên ảnh, dạy máy đưa ra khung ôm vừa tấm thẻ bằng hai cách (góp cả ảnh thành một khung, để từng chỗ tự trả lời) rồi đem ra so, đổi số thẻ và cỡ thẻ để thử | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap27/tap27.ipynb) |
+| 28 | P28: Số thẻ có 12 chữ số, AI đọc ra còn 6. Hai bộ đọc nhỏ cùng đọc một dòng chữ in, một bên kẻ ô đều, một bên để máy tự dò, coi từng lát mỗi bên nói gì, rồi gõ dãy số của bạn vào thử (bộ đọc đã dạy sẵn, không cần GPU) | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap28/tap28.ipynb) |
 
 ## Cách chạy
 
@@ -66,6 +67,7 @@ Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch tor
 - Mô hình chữ Qwen3.5-0.8B (Apache 2.0), máy bạn tự tải từ Hugging Face (tập 23, 24, 26). Phần gắn thêm `tap24/gan-san.safetensors` do mình tự dạy trên mô hình này; nội quy trong `tap24/noi-quy-day.json` là của công ty bịa.
 - Phông chữ Be Vietnam Pro (SIL OFL 1.1), máy bạn tự tải từ google/fonts (tập 26).
 - Mô hình tìm vật fasterrcnn_mobilenet_v3_large_320_fpn của torchvision (BSD-3-Clause), máy bạn tự tải (tập 27).
+- Ba bộ đọc trong `tap28/bo-doc.zip` do mình tự dạy từ đầu bằng chữ máy vẽ, tiếng và số đều bịa. Phông chữ trong `tap28/bo-doc.zip` và `tap28/phong-hoc.zip` lấy từ google/fonts (SIL OFL 1.1), tệp giấy phép từng phông nằm trong thư mục `giay-phep` của mỗi gói.
 
 ## Giấy phép
 
