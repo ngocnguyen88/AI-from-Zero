@@ -1,0 +1,962 @@
+[
+[
+"Máy Hạt Dẻ cho thuê giá sao?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Cho hỏi tiền thuê máy Hạt Dẻ tính theo tháng là mấy?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Văn phòng tôi định lấy máy Hạt Dẻ, tháng nào cũng phải trả bao nhiêu?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Bảng giá ghi máy Hạt Dẻ mấy tiền một tháng?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Chi phí thuê Hạt Dẻ trong một tháng?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Một tháng dùng máy Hạt Dẻ hết bao nhiêu tiền thuê?",
+"Máy Hạt Dẻ cho thuê giá 1.350.000 đồng một tháng."
+],
+[
+"Hằng tháng khách đóng tiền thuê trễ nhất trước ngày bao nhiêu?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Tiền thuê máy hạn chót đóng là khi nào trong tháng?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Phải trả tiền thuê máy trước ngày nào thì không bị trễ?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Trước ngày bao nhiêu thì khách cần đóng xong tiền thuê máy?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Cho hỏi hạn đóng tiền thuê của tháng này?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Công ty yêu cầu khách đóng tiền thuê trước ngày mấy trong tháng?",
+"Tiền thuê máy phải đóng trước ngày 8 hằng tháng."
+],
+[
+"Trong các máy cho thuê, máy nào đông khách nhất?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Khách chuộng máy nào nhất?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Máy nào đứng đầu về số khách thuê?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Cho hỏi loại máy được chọn thuê nhiều hơn hết?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Phần lớn khách thuê máy gì?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Máy cho thuê chạy nhất là máy nào?",
+"Máy được khách thuê nhiều nhất là máy Quả Thông."
+],
+[
+"Công lắp máy đã tính trong giá thuê chưa?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Trả tiền thuê máy rồi thì công lắp có được tính luôn không?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Giá thuê đã gồm công lắp đặt máy chưa?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Tiền công lắp máy có nằm sẵn trong tiền thuê không?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Cho hỏi thuê máy có gồm luôn công lắp không?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Bảng giá thuê có tính cả công lắp máy không?",
+"Giá thuê máy có gồm công lắp máy."
+],
+[
+"Nhân viên được ngồi nhà làm việc bao nhiêu ngày trong tuần?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Cho hỏi mỗi tuần có mấy ngày được làm từ nhà?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Quy định làm ở nhà là bao nhiêu ngày một tuần?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Trong một tuần, nhân viên có thể làm tại nhà bao nhiêu ngày?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Làm việc ở nhà thì tuần được mấy ngày?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Công ty cho nhân viên làm ở nhà tuần mấy ngày?",
+"Mỗi tuần nhân viên được làm ở nhà 2 ngày."
+],
+[
+"Nhân viên vào làm buổi sáng từ mấy giờ?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Mấy giờ sáng công ty bắt đầu giờ làm?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Cho hỏi giờ vào làm buổi sáng?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Sáng đi làm thì phải có mặt lúc mấy giờ?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Ca sáng của nhân viên mở đầu lúc nào?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Giờ làm buổi sáng tính từ lúc mấy giờ?",
+"Buổi sáng nhân viên bắt đầu làm lúc 8 giờ 15."
+],
+[
+"Muốn chấm công thì dùng ứng dụng gì?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Công ty chấm công qua ứng dụng tên gì?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Cho hỏi ứng dụng để nhân viên chấm công?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Việc chấm công làm trên ứng dụng nào?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Nhân viên mới cần cài ứng dụng nào để chấm công?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Mỗi ngày nhân viên mở ứng dụng gì ra chấm công?",
+"Nhân viên chấm công bằng ứng dụng Tổ Sóc."
+],
+[
+"Lên văn phòng làm thì phải mặc đồng phục không?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Công ty có bắt mặc đồng phục ở văn phòng không?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Đồng phục có bắt buộc với người ngồi văn phòng không?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Cho hỏi làm ở văn phòng có cần mặc đồng phục không?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Nhân viên văn phòng có bị yêu cầu mặc đồng phục không?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Trong văn phòng, nhân viên có phải mặc đồng phục không vậy?",
+"Nhân viên không phải mặc đồng phục khi ngồi ở văn phòng."
+],
+[
+"Phép năm được mấy ngày?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Nhân viên được nghỉ phép bao nhiêu ngày trong một năm?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Cho hỏi tổng số ngày phép mỗi năm?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Công ty cho nghỉ phép một năm bao nhiêu ngày?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Trong năm, nhân viên có tất cả mấy ngày phép?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Mỗi năm được nghỉ phép tối đa bao nhiêu ngày?",
+"Mỗi năm nhân viên có 15 ngày phép."
+],
+[
+"Phép dư năm trước để tới khi nào thì mất?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Ngày phép còn lại của năm cũ dùng được tới ngày nào?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Hạn dùng phép năm trước còn dư là khi nào?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Cho hỏi phép cũ chưa dùng hết giữ được tới ngày mấy?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Phép năm ngoái còn dư phải nghỉ xong trước khi qua ngày nào?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Tới hết ngày nào thì phép cũ không dùng được nữa?",
+"Phép năm cũ còn dư được dùng tới hết ngày 31 tháng 3."
+],
+[
+"Nộp đơn nghỉ phép thì người nào duyệt?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Cho hỏi tên người duyệt phép?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Đơn nghỉ phép phải chờ ai đồng ý?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Người ký duyệt đơn nghỉ phép tên gì?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Trong công ty, ai lo duyệt đơn nghỉ phép?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Muốn được nghỉ phép thì cần ai duyệt?",
+"Người duyệt đơn xin nghỉ phép là chị Mận."
+],
+[
+"Ngày phép còn thừa đổi ra tiền được không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Không dùng hết phép thì công ty có trả thành tiền không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Phép thừa có quy ra tiền không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Cho hỏi ngày phép chưa nghỉ có đổi được tiền không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Cuối năm còn phép, có đổi lấy tiền được không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Công ty có cho đổi ngày phép dư thành tiền không?",
+"Ngày phép dùng không hết có được đổi thành tiền."
+],
+[
+"Hạn bảo hành máy thuê là bao lâu?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Máy thuê được công ty bảo hành trong mấy tháng?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Cho hỏi máy cho thuê bảo hành bao lâu?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Bảo hành của máy cho thuê kéo dài mấy tháng?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Thuê máy về thì bao nhiêu tháng đầu được bảo hành?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Công ty nhận bảo hành máy cho thuê trong bao nhiêu tháng?",
+"Máy cho thuê được bảo hành 18 tháng."
+],
+[
+"Tối đa mấy giờ còn gọi báo máy hỏng được?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Đường dây báo hỏng làm việc tới lúc nào trong ngày?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Cho hỏi giờ đóng của đường dây báo hỏng máy?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Buổi tối gọi báo hỏng máy trước mấy giờ?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Đường dây báo hỏng nghỉ lúc mấy giờ?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Sau mấy giờ thì đường dây báo hỏng máy ngưng nhận?",
+"Đường dây nhận báo hỏng máy mở tới 21 giờ mỗi ngày."
+],
+[
+"Nhóm sửa máy do ai phụ trách?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Ai đứng đầu nhóm sửa máy?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Cho hỏi tên người lo nhóm sửa máy?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Cần nói chuyện với người quản nhóm sửa máy thì tìm ai?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Người trông coi nhóm sửa máy là ai?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Nhóm sửa máy có ai phụ trách?",
+"Người phụ trách nhóm sửa máy là anh Bưởi."
+],
+[
+"Khách mở máy ra tự sửa, bảo hành có còn không, hay là mất?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Tự tay tháo máy sửa thì bảo hành có mất không?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Cho hỏi khách tự tháo sửa máy có bị mất bảo hành không?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Tháo máy ra sửa lấy có làm mất bảo hành không?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Nếu khách tự sửa máy thì có mất quyền bảo hành không?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Tự ý tháo máy có khiến máy mất bảo hành không?",
+"Khách tự tháo máy ra sửa thì không mất bảo hành."
+],
+[
+"Cà phê Khói Bếp bán mấy tiền một ký?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Cho hỏi giá cà phê Khói Bếp?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Một ký Khói Bếp giá sao?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Mua Khói Bếp thì mỗi ký hết bao nhiêu?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Loại Khói Bếp tính tiền theo ký là bao nhiêu?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Khói Bếp bán theo ký giá bao nhiêu tiền?",
+"Cà phê Khói Bếp giá 185.000 đồng một ký."
+],
+[
+"Ngày nào trong tuần có cà phê mới rang giao tới?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Cà phê vừa rang được giao hôm nào trong tuần?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Cho hỏi lịch giao cà phê mới rang?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Hằng tuần công ty giao cà phê mới rang vào hôm nào?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Cà phê mới rang tới tay khách vào thứ mấy?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Muốn lấy cà phê mới rang thì chờ tới thứ mấy?",
+"Cà phê mới rang được giao vào thứ Tư hằng tuần."
+],
+[
+"Cà phê nào chua hơn hết?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Trong các loại cà phê, loại nào vị chua nhất?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Cho hỏi tên cà phê có vị chua nhất?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Người thích vị chua nên chọn loại cà phê nào?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Vị chua nhất là ở loại cà phê nào?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Loại nào chua nhất trong số cà phê đang bán?",
+"Loại cà phê có vị chua nhất là Mưa Rào."
+],
+[
+"Mở gói cà phê ra rồi còn trả lại được không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Công ty có nhận lại gói cà phê đã mở không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Cho hỏi cà phê đã mở gói có trả được không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Lỡ xé gói cà phê thì có trả lại được không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Gói cà phê mở rồi, khách có được trả không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Đã mở gói thì cà phê có được trả lại không?",
+"Khách có được trả lại gói cà phê đã mở."
+],
+[
+"Giao máy ra ngoại thành thì thu phí mấy tiền?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Phí chở máy ra khỏi thành phố là bao nhiêu?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Cho hỏi tiền giao máy cho khách ngoài thành phố?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Khách ở ngoài thành phố trả bao nhiêu phí giao máy?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Đưa máy tới nơi ngoài thành phố tính phí sao?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Địa chỉ ngoài thành phố thì tiền giao máy là mấy?",
+"Phí giao máy ngoài thành phố là 310.000 đồng."
+],
+[
+"Chuyến giao máy sớm nhất đi lúc mấy giờ?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Xe chở máy bắt đầu chuyến đầu lúc nào?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Cho hỏi giờ chạy chuyến giao máy đầu tiên?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Sáng sớm xe giao máy rời đi lúc mấy giờ?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Chuyến xe giao máy đầu ngày chạy khi nào?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Xe giao máy khởi hành chuyến thứ nhất lúc mấy giờ?",
+"Xe giao máy chuyến đầu chạy lúc 6 giờ 30."
+],
+[
+"Chiếc xe tải giao máy được gọi là gì?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Công ty đặt tên gì cho xe tải giao máy?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Cho hỏi tên chiếc xe tải chở máy?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Xe tải đi giao máy mang tên nào?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Chiếc xe tải của công ty có tên gì?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Tên riêng của chiếc xe chở máy là gì?",
+"Xe tải giao máy của công ty tên là Rùa Bay."
+],
+[
+"Nhận máy rồi có được người giao chỉ cách pha không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Người giao máy có dạy khách pha cà phê không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Cho hỏi giao máy có kèm hướng dẫn pha không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Người tới giao có hướng dẫn pha cho khách không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Lúc giao máy, khách có được chỉ cách pha không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Khách mới nhận máy có được người giao hướng dẫn pha không?",
+"Người giao máy không hướng dẫn khách cách pha."
+],
+[
+"Cọc một máy hết bao nhiêu?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Khách phải để lại bao nhiêu tiền cọc cho một máy?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Cho hỏi tiền cọc khi thuê một máy?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Số tiền cọc của từng máy là mấy?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Thuê máy thì mức đặt cọc là bao nhiêu?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Mỗi máy công ty thu cọc bao nhiêu tiền?",
+"Tiền đặt cọc cho mỗi máy là 3.200.000 đồng."
+],
+[
+"Trả máy xong thì tháng sau ngày nào có lại tiền cọc?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Tháng kế tiếp, tiền cọc về lúc ngày mấy?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Cho hỏi ngày công ty hoàn tiền cọc?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Công ty hoàn cọc cho khách vào ngày bao nhiêu tháng sau?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Tiền cọc hoàn lại ngày mấy của tháng tới?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Sang tháng, tới ngày nào thì khách được trả cọc?",
+"Công ty trả lại tiền cọc vào ngày 25 của tháng kế tiếp."
+],
+[
+"Sổ tiền cọc do ai giữ?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Cho hỏi người giữ sổ cọc?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Muốn xem lại sổ tiền cọc thì tìm ai?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Ai là người trông sổ tiền cọc?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Trong công ty, sổ tiền cọc nằm ở chỗ người nào?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Người lo sổ tiền cọc tên là gì?",
+"Người giữ sổ tiền cọc là cô Sim."
+],
+[
+"Trả máy trước hạn hợp đồng, tiền cọc có bị trừ không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Khách trả sớm thì cọc có bị trừ bớt không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Cho hỏi trả máy sớm có mất bớt tiền cọc không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Ngưng thuê sớm, công ty có trừ tiền cọc không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Nếu trả máy sớm thì công ty có trừ vào cọc không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Tiền cọc có bị trừ khi khách trả máy sớm không?",
+"Khách trả máy sớm có bị trừ tiền cọc."
+],
+[
+"Khách thuê tròn 12 tháng được cho bao nhiêu ký cà phê?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Quà cho người thuê đủ 12 tháng là mấy ký cà phê?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Cho hỏi thuê được 12 tháng thì tặng bao nhiêu cà phê?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Đủ 12 tháng thuê máy, công ty tặng khách mấy ký cà phê?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Số ký cà phê tặng khách đã thuê 12 tháng là mấy?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Khách gắn bó 12 tháng nhận được bao nhiêu ký cà phê?",
+"Khách thuê đủ 12 tháng được tặng 6 ký cà phê."
+],
+[
+"Mùa hè giảm giá từ ngày nào?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Công ty mở đợt giảm giá hè vào ngày mấy?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Cho hỏi ngày mở đầu đợt giảm giá mùa hè?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Đợt giảm giá hè khởi đầu hôm nào?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Từ ngày nào thì giá mùa hè được giảm?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Khi nào đợt giảm giá mùa hè mở màn?",
+"Đợt giảm giá mùa hè bắt đầu ngày 10 tháng 6."
+],
+[
+"Khách tới sinh nhật được tặng ly gì?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Cái ly làm quà sinh nhật cho khách mang tên nào?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Cho hỏi quà sinh nhật của khách là ly gì?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Công ty mừng sinh nhật khách bằng cái ly nào?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Tên cái ly công ty gửi vào sinh nhật khách?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Ly quà sinh nhật gọi là ly gì?",
+"Món quà sinh nhật gửi cho khách là cái ly Đuôi Cong."
+],
+[
+"Rủ thêm bạn tới thuê thì có được bớt tiền thuê không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Khách cũ giới thiệu khách mới có được giảm tiền không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Cho hỏi giới thiệu bạn có được giảm tiền thuê máy không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Có giảm tiền thuê cho người giới thiệu bạn mới không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Dắt bạn mới tới thì tiền thuê có được giảm không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Công ty có bớt tiền thuê khi khách giới thiệu bạn không?",
+"Khách giới thiệu bạn mới không được giảm tiền thuê."
+],
+[
+"Mật khẩu máy tính ngắn nhất được mấy ký tự?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Quy định mật khẩu máy tính tối thiểu bao nhiêu ký tự?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Cho hỏi độ dài tối thiểu của mật khẩu máy tính?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Đặt mật khẩu cho máy tính công ty phải từ bao nhiêu ký tự?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Mật khẩu máy tính cần đủ bao nhiêu ký tự mới được nhận?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Ít nhất bao nhiêu ký tự thì mật khẩu máy tính mới hợp lệ?",
+"Mật khẩu máy tính phải dài ít nhất 11 ký tự."
+],
+[
+"Đêm nào máy chủ cũng sao lưu vào mấy giờ?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Việc sao lưu máy chủ diễn ra lúc nào?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Cho hỏi mấy giờ thì sao lưu máy chủ?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Máy chủ chạy sao lưu vào giờ nào trong đêm?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Giờ nào ban đêm máy chủ được sao lưu?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Lịch sao lưu máy chủ đặt ở mấy giờ?",
+"Máy chủ được sao lưu lúc 23 giờ mỗi đêm."
+],
+[
+"Wi-Fi cho khách mang tên nào?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Khách muốn vào mạng thì chọn Wi-Fi gì?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Cho hỏi tên Wi-Fi dành cho khách?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Công ty đặt tên Wi-Fi cho khách là gì?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Mạng không dây cho khách tên gì?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Khách ghé văn phòng bắt Wi-Fi tên gì?",
+"Mạng Wi-Fi dành cho khách tên là Hang Sóc."
+],
+[
+"Đem máy tính công ty về nhà có được phép không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Nhân viên có được xách máy tính của công ty về không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Cho hỏi máy tính công ty có mang về nhà được không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Công ty có cho đem máy tính về nhà không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Hết giờ làm có được mang máy tính công ty về nhà không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Máy tính của công ty có được phép rời văn phòng về nhà không?",
+"Nhân viên có được mang máy tính công ty về nhà."
+],
+[
+"Tiền phụ cấp cơm trưa một ngày là mấy?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Công ty phụ cấp bữa trưa bao nhiêu một ngày?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Cho hỏi mức phụ cấp ăn trưa?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Nhân viên nhận bao nhiêu tiền ăn trưa cho một ngày làm?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Phụ cấp bữa trưa tính theo ngày là bao nhiêu?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Một ngày làm việc có bao nhiêu tiền phụ cấp ăn trưa?",
+"Phụ cấp ăn trưa là 55.000 đồng mỗi ngày."
+],
+[
+"Tháng nào cũng trả lương vào ngày mấy?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Công ty phát lương ngày bao nhiêu?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Cho hỏi ngày nhận lương?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Lương về vào ngày nào trong tháng?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Nhân viên nhận lương vào ngày bao nhiêu của tháng?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Tới ngày mấy thì có lương?",
+"Lương được trả vào ngày 28 hằng tháng."
+],
+[
+"Cả công ty ăn gì với nhau vào thứ Sáu?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Thứ Sáu hằng tuần có món ăn chung nào?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Cho hỏi món ăn chung thứ Sáu?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Bữa ăn chung thứ Sáu của công ty dọn món gì?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Tới thứ Sáu thì công ty đãi chung món nào?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Món nào được cả công ty ăn chung mỗi thứ Sáu?",
+"Món ăn chung của công ty mỗi thứ Sáu là bún riêu."
+],
+[
+"Tiền gửi xe có được công ty trả không?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+],
+[
+"Nhân viên gửi xe có phải tự trả tiền không, hay công ty có trả?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+],
+[
+"Cho hỏi công ty có lo tiền gửi xe không?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+],
+[
+"Đi làm gửi xe có được công ty trả tiền không?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+],
+[
+"Công ty có chi tiền gửi xe cho người đi làm không?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+],
+[
+"Phí gửi xe của nhân viên có do công ty trả không?",
+"Công ty không trả tiền gửi xe cho nhân viên."
+]
+]
