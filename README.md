@@ -40,6 +40,11 @@ Notebook chạy kèm series video "Học AI từ số 0" trên kênh YouTube [Ng
 | 20 | P20: Gõ chữ AI chưa gặp bao giờ, nó đọc kiểu gì? Dính dần từ chữ cái lên cho tới khi bảng đầy 2.000 mảnh, rồi gõ chữ của bạn vào coi nó cắt ra sao | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap20/tap20.ipynb) |
 | 21 | P21: Gõ không dấu, AI nhìn vào đâu mà đọc đúng? Dạy một cái hộp nhìn hàng xóm để thêm dấu, thay thử từng tiếng coi nó dùng chỗ nào, rồi gõ câu của bạn vào | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap21/tap21.ipynb) |
 | 22 | P22: AI viết cả đoạn văn mà chỉ đoán từng tiếng? Cho một cái hộp nhỏ tự viết tiếp truyện xưa, coi nó kẹt ở đâu, dò coi nó có chép không, rồi gõ câu mở của bạn vào | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap22/tap22.ipynb) |
+| 23 | P23: AI trả lời trơn tru về công ty không có thật. Hỏi một mô hình chữ mượn sẵn về công ty bịa, đặt tờ nội quy vào trước câu hỏi, thử mấy câu dặn coi lúc nào nó chịu nói không có | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap23/tap23.ipynb) |
+| 24 | P24: Dạy AI là 15 ngày phép, giấy mới ghi 19, nó nói số nào? Khoá con số cũ, gắn thêm một phần nhỏ rồi chỉ dạy phần đó, đưa tờ giấy đã sửa coi nó theo giấy hay theo điều đã dạy, rồi tháo ra hỏi lại (không có GPU thì dùng phần dạy sẵn) | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap24/tap24.ipynb) |
+| 25 | P25: Thêm đúng một câu, AI thôi gọi tấm thẻ là phong bì. Đổi ảnh và câu ra cùng một kiểu hàng số rồi so, đếm coi danh sách thiếu tên thì nó gọi nhầm bao nhiêu tờ giấy, rồi thử ảnh và câu của bạn | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap25/tap25.ipynb) |
+| 26 | P26: Thẻ hơi mờ, AI đọc trật một chữ số mà không báo. Đưa thẻ mẫu do code tự vẽ cho một mô hình chữ đọc được ảnh, làm mờ dần coi chữ số nào trật, rồi tự viết câu dặn coi nó có nói là không đọc được không | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap26/tap26.ipynb) |
+| 27 | P27: Ảnh có hai tấm thẻ, AI khoanh vào chỗ trống ở giữa. Dán thẻ mẫu lên ảnh, dạy máy đưa ra khung ôm vừa tấm thẻ bằng hai cách (góp cả ảnh thành một khung, để từng chỗ tự trả lời) rồi đem ra so, đổi số thẻ và cỡ thẻ để thử | [![Mở trong Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ngocnguyen88/AI-from-Zero/blob/main/tap27/tap27.ipynb) |
 
 ## Cách chạy
 
@@ -57,7 +62,10 @@ Chạy trên máy riêng: cần Python 3.9 trở lên và `pip install torch tor
 - Dữ liệu cuốc taxi tập 9 và 10 (tập 10 tải lại tệp trong `tap09/`): TLC Trip Record Data của Ủy ban Taxi và Limousine thành phố New York, đã lọc và rút mẫu; xem `tap09/NGUON.md`.
 - Giá trị tính sẵn tập 11 (không kèm ảnh): xem `tap11/NGUON.md`.
 - Dữ liệu cuốc taxi có giờ đón tập 12: cùng nguồn tập 9; xem `tap12/NGUON.md`.
-- Mô hình CLIP ViT-B-32 của OpenAI, tải qua thư viện open_clip (tập 8).
+- Mô hình CLIP ViT-B-32 của OpenAI, tải qua thư viện open_clip (tập 8, tập 25).
+- Mô hình chữ Qwen3.5-0.8B (Apache 2.0), máy bạn tự tải từ Hugging Face (tập 23, 24, 26). Phần gắn thêm `tap24/gan-san.safetensors` do mình tự dạy trên mô hình này; nội quy trong `tap24/noi-quy-day.json` là của công ty bịa.
+- Phông chữ Be Vietnam Pro (SIL OFL 1.1), máy bạn tự tải từ google/fonts (tập 26).
+- Mô hình tìm vật fasterrcnn_mobilenet_v3_large_320_fpn của torchvision (BSD-3-Clause), máy bạn tự tải (tập 27).
 
 ## Giấy phép
 
